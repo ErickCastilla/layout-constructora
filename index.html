@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Constex</title>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Ubuntu:wght@500;700&display=swap" rel="stylesheet" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+        <link rel="stylesheet" href="style.css" />
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    </head>
+    <body>
+        <header class="ancho margen contenedor-header-padre" id="inicio">
+            <div class="contenedor-header1">
+                <figure class="contenedor-logo">
+                    <img src="img/header-logo.png" alt="" />
+                </figure>
+                <div class="contenedor-menu-phone" id="btn-menu">
+                    <a href="#"><i class="fa-solid fa-bars"></i></a>
+                </div>
+            </div>
+            <nav class="contenedor-header2" id="menu-principal">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#testimonios">Testimonios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="#" class="bton-naranja" id="boton_modal">Suscríbete</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="seccion-slider">
+            <ul class="rslides" id="slider">
+                <li>
+                    <img src="img/slide1.jpeg" alt="" />
+                    <div class="texto-slide">
+                        <h1>Construimos tu futuro</h1>
+                        <p>Obras con calidad y seguridad.</p>
+                    </div>
+                </li>
+                <li>
+                    <img src="img/slide2.png" alt="" />
+                    <div class="texto-slide">
+                        <h1>Remodelamos tu casa</h1>
+                        <p>Le damos una nueva vida a tus espacios.</p>
+                    </div>
+                </li>
+                <li>
+                    <img src="img/slide3.jpg" alt="" />
+                    <div class="texto-slide">
+                        <h1>Diseño y arquitectura</h1>
+                        <p>Planos y proyectos a tu medida.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="ancho margen seccion-nosotros" id="nosotros">
+            <article class="nosotros-texto wow animate__fadeInLeft">
+                <h2>Nosotros</h2>
+                <span class="subtitulo">¿Quiénes somos?</span>
+                <hr class="linea-naranja" />
+                <p>Somos una empresa de construcción con años de experiencia. Trabajamos con un equipo capacitado para entregar cada obra a tiempo y con la mejor calidad.</p>
+                <a href="#contacto" class="bton-naranja">Ver más</a>
+            </article>
+            <figure class="nosotros-imagen wow animate__fadeInRight">
+                <img src="img/about-img.png" alt="" />
+            </figure>
+        </section>
+
+        <section class="seccion-video">
+            <div class="ancho margen contenedor-video">
+                <figure class="video">
+                    <video controls>
+                        <source src="videos/video1.mp4" type="" />
+                    </video>
+                </figure>
+                <article class="tarjeta-video">
+                    <h2>Conoce más de nosotros</h2>
+                    <div class="acordeon-titulo">
+                        <h3>¿Cuánto tarda una obra?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <p class="acordeon-contenido">Depende del tamaño, pero te damos un tiempo de entrega desde el primer día.</p>
+                    <div class="acordeon-titulo">
+                        <h3>¿Dan garantía?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <p class="acordeon-contenido">Sí, todas nuestras obras tienen garantía por escrito.</p>
+                    <div class="acordeon-titulo">
+                        <h3>¿Hacen cotizaciones?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <p class="acordeon-contenido">Sí, la cotización es gratis. Escríbenos en el formulario.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="ancho margen" id="servicios">
+            <h2>Servicios</h2>
+            <span class="subtitulo">¿Qué hacemos?</span>
+            <hr class="linea-naranja" />
+            <div class="contenedor-servicios">
+                <article class="tarjeta-servicio">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    <div>
+                        <h3>Operación rápida</h3>
+                        <p>Empezamos tu obra en poco tiempo.</p>
+                    </div>
+                </article>
+                <article class="tarjeta-servicio">
+                    <i class="fa-solid fa-helmet-safety"></i>
+                    <div>
+                        <h3>Consultoría</h3>
+                        <p>Te asesoramos antes de construir.</p>
+                    </div>
+                </article>
+                <article class="tarjeta-servicio">
+                    <i class="fa-solid fa-trowel-bricks"></i>
+                    <div>
+                        <h3>Remodelación</h3>
+                        <p>Renovamos casas, oficinas y locales.</p>
+                    </div>
+                </article>
+                <article class="tarjeta-servicio">
+                    <i class="fa-solid fa-house-chimney"></i>
+                    <div>
+                        <h3>Arquitectura</h3>
+                        <p>Diseñamos el proyecto completo.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="ancho margen" id="proyectos">
+            <h2>Proyectos</h2>
+            <span class="subtitulo">Nuestros trabajos</span>
+            <hr class="linea-naranja" />
+            <div class="galeria">
+                <a data-fancybox="gallery" data-src="img/proyecto1.jpeg">
+                    <figure>
+                        <img src="img/proyecto1.jpeg" alt="" />
+                    </figure>
+                </a>
+                <a data-fancybox="gallery" data-src="img/proyecto2.jpeg">
+                    <figure>
+                        <img src="img/proyecto2.jpeg" alt="" />
+                    </figure>
+                </a>
+                <a data-fancybox="gallery" data-src="img/proyecto3.jpeg">
+                    <figure>
+                        <img src="img/proyecto3.jpeg" alt="" />
+                    </figure>
+                </a>
+                <a data-fancybox="gallery" data-src="img/proyecto4.jpg">
+                    <figure>
+                        <img src="img/proyecto4.jpg" alt="" />
+                    </figure>
+                </a>
+            </div>
+        </section>
+
+        <section class="ancho margen" id="testimonios">
+            <h2>Testimonios</h2>
+            <span class="subtitulo">¿Qué dicen nuestros clientes?</span>
+            <hr class="linea-naranja" />
+            <div id="carousel">
+                <div id="slide-container">
+                    <article class="slide" data-slideindex="0">
+                        <p>"Terminaron mi casa a tiempo y quedó muy bien."</p>
+                        <figure class="foto-cliente"><img src="img/cliente1.png" alt="" /></figure>
+                        <h3>Alejandra Najera</h3>
+                    </article>
+                    <article class="slide" data-slideindex="1">
+                        <p>"Muy buen trato y un trabajo limpio."</p>
+                        <figure class="foto-cliente"><img src="img/cliente2.png" alt="" /></figure>
+                        <h3>Rita Morales</h3>
+                    </article>
+                    <article class="slide" data-slideindex="2">
+                        <p>"Remodelaron mi oficina en dos semanas."</p>
+                        <figure class="foto-cliente"><img src="img/cliente3.png" alt="" /></figure>
+                        <h3>Harry Kemp</h3>
+                    </article>
+                    <article class="slide" data-slideindex="3">
+                        <p>"Los recomiendo, cumplieron con todo."</p>
+                        <figure class="foto-cliente"><img src="img/cliente4.png" alt="" /></figure>
+                        <h3>Ana López</h3>
+                    </article>
+                </div>
+                <div class="contenedor_flechas">
+                    <a id="back-button" class="arrow back"><i class="fa-solid fa-chevron-left"></i></a>
+                    <a id="forward-button" class="arrow forward"><i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+                <div class="slide-indicators">
+                    <div class="slide-indicator active"></div>
+                    <div class="slide-indicator"></div>
+                    <div class="slide-indicator"></div>
+                    <div class="slide-indicator"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion-socios">
+            <div class="ancho margen contenedor-socios">
+                <article class="socios-texto">
+                    <h2>Socios</h2>
+                    <span class="subtitulo">Trabajamos con</span>
+                    <hr class="linea-naranja" />
+                    <p>Empresas que confían en nosotros y con las que trabajamos en cada proyecto.</p>
+                </article>
+                <div class="logos">
+                    <figure>
+                        <img src="img/cmp-lg-1.png" alt="" />
+                        <div class="capa"></div>
+                    </figure>
+                    <figure>
+                        <img src="img/cmp-lg-2.png" alt="" />
+                        <div class="capa"></div>
+                    </figure>
+                    <figure>
+                        <img src="img/cmp-lg-3.png" alt="" />
+                        <div class="capa"></div>
+                    </figure>
+                    <figure>
+                        <img src="img/cmp-lg-4.png" alt="" />
+                        <div class="capa"></div>
+                    </figure>
+                    <figure>
+                        <img src="img/cmp-lg-5.png" alt="" />
+                        <div class="capa"></div>
+                    </figure>
+                    <figure>
+                        <img src="img/cmp-lg-6.png" alt="" />
+                        <div class="capa"></div>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="ancho margen" id="contacto">
+            <h2>Contáctanos</h2>
+            <span class="subtitulo">Pide tu cotización</span>
+            <hr class="linea-naranja" />
+            <div class="formulario">
+                <input type="text" placeholder="Nombre*" id="nombre" />
+                <input type="text" placeholder="Email*" id="email" />
+                <input type="text" placeholder="Asunto*" id="asunto" />
+                <input type="text" placeholder="Mensaje" />
+                <button class="bton-naranja" id="btn-enviar">Enviar mensaje</button>
+            </div>
+        </section>
+
+        <footer class="footer-principal">
+            <div class="ancho margen contenedor-footer">
+                <div class="columna-footer">
+                    <figure class="contenedor-logo">
+                        <img src="img/header-logo.png" alt="" />
+                    </figure>
+                    <p>Empresa de construcción y remodelación.</p>
+                </div>
+                <div class="columna-footer">
+                    <h3>Redes</h3>
+                    <div class="redes">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="columna-footer">
+                    <h3>Contacto</h3>
+                    <p><i class="fa-solid fa-phone"></i> +52 999 123 4567</p>
+                    <p><i class="fa-solid fa-envelope"></i> info@constex.com</p>
+                </div>
+            </div>
+            <p class="centrar copyright">Todos los derechos reservados</p>
+        </footer>
+
+        <a href="#inicio" class="bton-arriba"><i class="fa-solid fa-arrow-up-long"></i></a>
+
+        <section id="modal" class="fondomodal">
+            <div class="contenidomodal">
+                <div class="alineacion_cerrar">
+                    <i id="cerrar_modal" class="cerrarmodal fa-solid fa-circle-xmark"></i>
+                </div>
+                <h2>Suscríbete</h2>
+                <p>Recibe nuestras noticias y promociones.</p>
+                <input type="text" placeholder="Tu email" />
+                <button class="bton-naranja">Suscribirme</button>
+            </div>
+        </section>
+
+        <script src="carousel.js"></script>
+        <script>
+            $("#btn-menu").click(function () {
+                $("#menu-principal").slideToggle();
+            });
+
+            $(function () {
+                $("#slider").responsiveSlides({
+                    auto: true,
+                    pager: false,
+                    nav: true,
+                    speed: 500,
+                    namespace: "callbacks",
+                    prevText: '<i class="fa-solid fa-angle-left"></i>',
+                    nextText: '<i class="fa-solid fa-angle-right"></i>',
+                });
+            });
+
+            $(".acordeon-titulo").click(function () {
+                $(this).next().slideToggle();
+            });
+
+            $("#boton_modal").click(function () {
+                $("#modal").addClass("mostrar");
+                return false;
+            });
+
+            $("#cerrar_modal").click(function () {
+                $("#modal").removeClass("mostrar");
+            });
+
+            $("#btn-enviar").click(function () {
+                if ($("#nombre").val() == "" || $("#email").val() == "" || $("#asunto").val() == "") {
+                    alert("Llena los campos con *");
+                } else {
+                    alert("Mensaje enviado");
+                }
+            });
+
+            Fancybox.bind('[data-fancybox="gallery"]', {});
+
+            new WOW({ animateClass: "animate__animated" }).init();
+        </script>
+    </body>
+</html>
